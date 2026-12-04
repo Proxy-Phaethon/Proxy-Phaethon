@@ -2,9 +2,7 @@
 
 # zia hawwa rasheed
 
-game developer · investigator at heart
-
-Building interactive experiences, investigative tools, and things that probably involve a suspicious amount of research.
+investigator at heart
 
 Interested in crime, digital forensics, intelligence, investigative storytelling, and the intersection between technology and human behaviour.
 
@@ -13,7 +11,6 @@ Interested in crime, digital forensics, intelligence, investigative storytelling
 ### languages
 
 ![Python](https://skillicons.dev/icons?i=python)
-![C#](https://skillicons.dev/icons?i=cs)
 
 ### connect
 
