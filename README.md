@@ -6,6 +6,8 @@ investigator at heart
 
 Interested in crime, digital forensics, intelligence, investigative storytelling, and the intersection between technology and human behaviour.
 
+building the interrete.
+
 ---
 
 ### languages
