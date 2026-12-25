@@ -13,6 +13,8 @@ building cerberus.
 ### languages
 
 ![Python](https://skillicons.dev/icons?i=python)
+![Rust](https://skillicons.dev/icons?i=rust)
+![Swift](https://skillicons.dev/icons?i=swift)
 
 ### connect
 
